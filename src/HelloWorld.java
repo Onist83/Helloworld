@@ -22,12 +22,13 @@ public class HelloWorld {
         int age = 17;
         boolean etudiant = true;
 
+        int addition = age + age;
         //Concatenation de text
         System.out.println("Nom: " + nom + " Age: " + age + " Etudiant: " + etudiant);
         System.out.println("Nom: " + nom);
         System.out.println("Age: " + age + " " + age);
         System.out.println(age + age);
-        System.out.println();
+        System.out.println(addition);
         System.out.println("Etudiant: " + etudiant);
 
         System.out.println(nom);
