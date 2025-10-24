@@ -2,9 +2,12 @@ public class HelloWorld {
     public static void main(String[] args) {
 
         //commentaire pour une ligne
+
         /*Commentaire sur
         plusieurs lignes*/
 
+
+        //Type primitif
         //nombre entier
         int number = 40;
         //nombre décimal
@@ -14,6 +17,8 @@ public class HelloWorld {
         boolean faux = false;
         // char caractere minuscule ou majuscule
         char a = 'A';
+
+
         //string type non primitif
         String nom = "Tanguy";
 
@@ -21,14 +26,15 @@ public class HelloWorld {
         nom = "Juan";
         int age = 17;
         boolean etudiant = true;
-
         int addition = age + age;
+
+
         //Concatenation de text
         System.out.println("Nom: " + nom + " Age: " + age + " Etudiant: " + etudiant);
         System.out.println("Nom: " + nom);
         System.out.println("Age: " + age + " " + age);
         System.out.println(age + age);
-        System.out.println(addition);
+        System.out.println("Age: " + addition);
         System.out.println("Etudiant: " + etudiant);
 
         System.out.println(nom);
